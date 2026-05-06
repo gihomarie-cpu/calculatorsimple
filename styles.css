@@ -1,0 +1,101 @@
+:root{
+  --bg: rgb(207, 211, 204);
+  --card: rgb(128, 114, 114);
+  --border: hsl(231, 24%, 49%);
+  --foreground: gray;
+  --muted-fg: hsl(22, 30%, 16%);
+  --muted: hsl(30, 49%, 44%);
+  --primary: hsl(165, 56%, 14%);
+  --primary-fg: hsl(305, 80%, 18%);
+  --secondary: rgb(241, 241, 241);
+  --third:rgba(44, 105, 121, 0.705);
+}
+body{
+ font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  background: var(--bg);
+  color: var(--foreground);
+  min-height: 100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:1rem;
+}
+.app { width: 100%;
+     max-width: 360px; 
+    }
+    .title{
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+.screen {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  text-align: end;
+  
+}
+.history {
+  color: var(--muted-fg);
+  font-size: 0.875rem;
+  height: 1.25rem;
+}
+
+.display {
+  font-size: 2rem;
+  font-weight: 300;
+  text-overflow: ellipsis;
+
+}
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.btn {
+  height: 4rem;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--foreground);
+  border-radius: 0.75rem;
+  text-decoration-color:var(--secondary);
+  font-size: 1.25rem;
+  font-weight:bolder;
+  cursor: pointer;
+  transition: background-color 0.15s, transform 0.05s;
+  font-family: inherit;
+}
+
+.btn:hover {
+   background: var(--secondary); 
+  }
+.btn:active {
+   transform: scale(0.96); 
+  }
+
+.btn.muted {
+  background: var(--muted);
+  border-color: transparent;
+}
+.btn.muted:hover {
+     background: rgb(19, 1, 1);
+    }
+.btn.operator{
+  background: var(--primary);
+  color: var(--primary-fg);
+  border-color: transparent;
+}
+.btn.operator:hover { 
+    opacity:1 ;
+    filter: var(--primary);
+    background-color: var(--third);
+ }
+ .btn.wide{
+    grid-column: span 2;
+ }
+
+
+
